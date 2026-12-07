@@ -109,6 +109,12 @@
 			<artifactId>spring-boot-starter-data-mongodb</artifactId>
 		</dependency>
 
+		<!-- Apache Kafka / Spring Kafka -->
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-kafka</artifactId>
+		</dependency>
+
 		<!-- JUnit 6, Mockito, AssertJ e Spring Test -->
 		<dependency>
 			<groupId>org.springframework.boot</groupId>

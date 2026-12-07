@@ -12,7 +12,7 @@ http:
       {
         "name": "Samsung OLED",
         "description": "Televisione",
-        "price": 999.99,
+        "price": 1499.99,
         "category": "TV",
         "brand": "Samsung"
       }
