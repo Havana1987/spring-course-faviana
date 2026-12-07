@@ -5,7 +5,10 @@ info:
 
 http:
   method: GET
-  url: http://localhost:8080/api/catalog/products/public/all
+  url: "{{base_url}}/api/catalog/products/public/all"
+  auth:
+    type: bearer
+    token: "{{access_token}}"
 
 settings:
   encodeUrl: true
